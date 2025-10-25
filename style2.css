@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.sidebar {
+    width: 60px;
+    height: 100vh;
+    background-color: #ccc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    position: fixed;
+}
+
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.menu li {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.menu img {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+.main-content {
+    margin-left: 80px;
+    padding: 20px;
+}
+
+.search-bar {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #333;
+    color: #fff;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+.book-item img {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+.book-list {
+    padding: 20px;
+}
+
+.book-item {
+    display: flex;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.book-link {
+    text-decoration: none; 
+    color: inherit;
+    display: flex; 
+    align-items: center; 
+}
+
+.book-link:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease;
+}
